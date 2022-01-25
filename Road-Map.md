@@ -3,7 +3,8 @@
 **2 jours:** dataset & preprocessing
 * Data gap + min/max
 * Comparer direction vent & direction eolienne
-* Disponibilite (power curve corrections) - 
+* Correction puissance/ vent
+* Disponibilité 
 * Comparer data meteo des 25 WTGs (Hamza) 
 * Aggreger puissance / energie des 25 WTGs
 
