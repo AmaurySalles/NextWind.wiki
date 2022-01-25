@@ -1,0 +1,14 @@
+## Planning:
+
+**2 jours:** dataset & preprocessing
+* Data gap + min/max
+* Comparer direction vent & direction eolienne
+* Disponibilite (power curve corrections) - 
+* Comparer data meteo des 25 WTGs (Hamza) 
+* Aggreger puissance / energie des 25 WTGs
+
+**3 jours:** Baseline + premier model prophet + trainer.py
+
+**2 jours:** Gros entrainement sur GCP avec model LSTM & Transformer
+
+**2 jours:** API & interface
