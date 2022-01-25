@@ -5,7 +5,7 @@
 * Comparer direction vent & direction eolienne
 * Correction puissance/ vent
 * Disponibilité 
-* Comparer data meteo des 25 WTGs (Hamza) 
+* Comparer data meteo des 25 WTGs
 * Aggreger puissance / energie des 25 WTGs
 
 **3 jours:** Baseline + premier model prophet + trainer.py
