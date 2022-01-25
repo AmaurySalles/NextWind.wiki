@@ -1,7 +1,7 @@
 ## Planning:
 
 **2 jours:** dataset & preprocessing
-* Data gap + min/max
+* Data gap, min/max, correlation heat map
 * Comparer direction vent & direction eolienne
 * Correction puissance/ vent
 * Disponibilité 
