@@ -7,3 +7,6 @@
 * [Illustrated Guide to Transformers Neural Network: A step by step explanation](https://www.youtube.com/watch?v=4Bdc55j80l8)
 * [AI Language Models & Transformers - Computerphile](https://www.youtube.com/watch?v=rURRYI66E54)
 * [OpenAI GPT-3 - Good At Almost Everything! :robot_face:](https://www.youtube.com/watch?v=_x9AwxfjxvE)
+
+# Sur l'eolien:
+* [Wind roses](https://www.nrel.gov/docs/fy17osti/68185.pdf) (intro & parts around graphs are interesting - skip equations)
