@@ -2,12 +2,12 @@
 
 **2 jours:** dataset & preprocessing
 * Data gap, min/max
-* Concat columns
+* Concat columns w/ suffix - Amaury
 * Index timestamp clean (missing & duplicate) - Hamza
 * Clean wind direction & nacelle misalignment - Nicolas
 * Clean nacelle - 
 * Clean wind speed - Elliot
-* Clean pitch angle - 
+* Clean pitch angle - Amaury
 
 * Aggreger puissance / energie des 25 WTGs
 * Correlation heat map
