@@ -9,7 +9,7 @@ Strategy :
 * Try different models:
    - SARIMAX,
    - Prophet,
-   - DARts,
+   - DARts https://towardsdatascience.com/7-libraries-that-help-in-time-series-problems-d59473e48ddd
    - XGBoost (linear ML), 
    - LSTM,
    - Transformer
