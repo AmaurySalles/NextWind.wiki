@@ -6,7 +6,13 @@ Strategy :
 * Feature engineering with stats for each WTG (perfect WTG)
 * Add weather forecast and history (scrapping)
 * Baseline
-* Try different models (SARIMAX, Prophet, RNN, LSTM, Transformer) with different temporalities (X days for small datasets)
+* Try different models:
+   - SARIMAX,
+   - Prophet,
+   - DARts,
+   - XGBoost (linear ML), 
+   - LSTM,
+   - Transformer
 
 
 
