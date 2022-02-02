@@ -1,5 +1,6 @@
 # Sur les LSTM:
 * [Kaggle - Wind Turbine - Code with LSTM solution (quick & dirty) (edited)](https://www.kaggle.com/pravdomirdobrev/predict-wind-power-output-with-keras-lstm)
+* https://towardsdatascience.com/single-and-multi-step-temperature-time-series-forecasting-for-vilnius-using-lstm-deep-learning-b9719a0009de
 
 
 # Sur les Transformer:
