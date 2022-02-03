@@ -15,4 +15,9 @@ Strategy :
    - Transformer
 
 
+Day : 03/02/2022
+
+* Delete scaling from pipeline
+* Create function to do imputing
+
 
