@@ -9,7 +9,8 @@
 1. Impute missing values (mean)
 2. Split into sequences (chronological order)
 3. Retrieve target from samples
-5. Split train, val & test sets
+4. Split train, val & test sets
+5. Save & load samples
 
 
 # Preprocessing steps (ML):
