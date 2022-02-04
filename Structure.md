@@ -17,7 +17,6 @@
 
 # Preprocessing steps (ML):
 1. Fetch pipeline 
-1.1 Impute missing values (interpolation)
-1.2 Scale data
-2. Re-arrange into dictionary
+2. Preprocess data (impute missing values (interpolation) & scale data)
+3. Re-arrange into dictionary
 4. Split train, val & test sets
