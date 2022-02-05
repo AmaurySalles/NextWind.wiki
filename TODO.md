@@ -2,6 +2,7 @@
 - Sine / cosine nacelle orientation
 - Avg wind speed / direction
 - Find external meteo data
+- 
 
 # Data pre-processing
 - Shuffle train/val/test sets
