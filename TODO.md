@@ -8,15 +8,20 @@ https://www.tensorflow.org/tutorials/structured_data/time_series
 - Find external meteo data
 - Sine / cosine datetime column (at least time, for model to understand the daily periodicity)  
 
+
 # Data pre-processing
 - Shuffle train/val/test sets
 - Chronological sequences with overlap
 -
 
+# Target / Sequence Length & Features
+- Investigate different sequence length / target length
+- Investigate with target forecasts (wind speeds, directions, etc.)
+
 
 # Model hyper-parameters
-- Investigate losses (mse / mae / etc.)
-- Increase / decrease learning rate
+- Investigate losses (mse / mae / huber)
+- Fine-tune learning rate
 
 
 # Model architecture
