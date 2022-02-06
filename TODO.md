@@ -1,8 +1,12 @@
+MUST READ:
+https://www.tensorflow.org/tutorials/structured_data/time_series
+
+
 # Feature engineering
 - Sine / cosine nacelle orientation
-- Avg wind speed / direction
+- Avg wind speed / direction - turn in vector (direction & magnitude)
 - Find external meteo data
-- 
+- Sine / cosine datetime column (at least time, for model to understand the daily periodicity)  
 
 # Data pre-processing
 - Shuffle train/val/test sets
