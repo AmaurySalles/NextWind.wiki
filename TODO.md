@@ -22,7 +22,7 @@ https://www.tensorflow.org/tutorials/structured_data/time_series
 # Model hyper-parameters
 - Investigate losses (mse / mae / huber)
 - Fine-tune learning rate
-
+- Discover Optuna
 
 # Model architecture
 - Try different layer sizes
