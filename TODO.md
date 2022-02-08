@@ -27,6 +27,7 @@ https://www.tensorflow.org/tutorials/structured_data/time_series
 # Model architecture
 - Try different layer sizes
 - Try other models  https://www.tensorflow.org/tutorials/structured_data/time_series
+                    https://machinelearningmastery.com/how-to-develop-lstm-models-for-multi-step-time-series-forecasting-of-household-power-consumption/
 
 
 # Model runs
