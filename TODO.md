@@ -3,9 +3,9 @@ https://www.tensorflow.org/tutorials/structured_data/time_series
 
 
 # Feature engineering
-- Sine / cosine nacelle orientation
-- Avg wind speed / direction - turn in vector (direction & magnitude)
-- Find external meteo data
+- Sine / cosine nacelle orientation - Amaury DONE
+- Avg wind speed / direction - turn in vector (direction & magnitude) - Amaury DONE
+- Find external meteo data - Nicolas
 - Sine / cosine datetime column (at least time, for model to understand the daily periodicity)  
 
 
