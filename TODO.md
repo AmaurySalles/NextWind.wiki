@@ -29,6 +29,9 @@ DONE
 
 
 # Models
+- LSTM:
+   - Preproc normalisation vs. BatchNormalisation
+   - LSTM with return sequence = True
 - Transformer https://keras.io/examples/timeseries/timeseries_transformer_classification/
 - XGBoost
 -
