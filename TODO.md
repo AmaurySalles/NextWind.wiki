@@ -1,41 +1,19 @@
-MUST READ:
-https://www.tensorflow.org/tutorials/structured_data/time_series
+#To-Do
+- Pipeline avec .predict() ==> Back-End Streamlit ==> Amaury et Elliot
+- Faire Datasets des Bad Turbines ==> Nico
+- Streamlit front-end ==> Carte, localisation d'un site d'eoliennes, Pop-Up lorsque l'on passe la souris sur une éolienne contenant les caractéristiques de celle-ci + prediction ==> Hamza
+- Optimiser le modèle - Amaury et Elliot
+- Faire les slides
 
 
-# Feature engineering
-DONE
-
-# Data pre-processing
-DONE
-
-# Target / Sequence Length & Features
-- Investigate different sequence length / target length
-- Investigate with target forecasts (wind speeds, directions, etc.)
 
 
-# Model hyper-parameters
-- Fine-tune learning rate
-- Discover Optuna
 
-# Model architecture
-- Try different layer sizes
-- Try other models  https://www.tensorflow.org/tutorials/structured_data/time_series
-                    https://machinelearningmastery.com/how-to-develop-lstm-models-for-multi-step-time-series-forecasting-of-household-power-consumption/
+#Demo Day : 
 
-
-# Model runs
-- Increase early stopping
-- Increase / decrease batch size
-
-
-# Models
-- LSTM:
-   - Preproc normalisation vs. BatchNormalisation
-   - LSTM with return sequence = True
-- Transformer https://keras.io/examples/timeseries/timeseries_transformer_classification/
-- XGBoost
--
-
-# Demo:
-- Pipeline avec .predict()
-- Streamlit
+1)Intro -- usecase -- 1 slide
+Comment repondre au pb -- 1 slide
+1 slide Baseline
+Quelques slides sur le model, rentrer dans la technique -- 2 slides
+Parler des résultats -- 1 slide
+Demo Streamlit
